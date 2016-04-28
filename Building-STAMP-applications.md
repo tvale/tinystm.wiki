@@ -1,1 +1,1 @@
-Run `make -f Makefile.stm` from within each STAMP applications directory, e.g. stamp-0.9.10/bayes, stamp-0.9-10/genome, etc.
+Run `make -f Makefile.stm` from within each STAMP applications directory, e.g. `stamp-0.9.10/bayes`, `stamp-0.9-10/genome`, etc.
