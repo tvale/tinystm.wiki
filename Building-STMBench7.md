@@ -1,0 +1,1 @@
+Run `make STM=tinySTM` from within the STMBench7 directory.
