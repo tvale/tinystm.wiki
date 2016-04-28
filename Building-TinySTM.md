@@ -1,0 +1,1 @@
+Run `make` from the project root.
